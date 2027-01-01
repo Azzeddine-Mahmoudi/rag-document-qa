@@ -1,0 +1,61 @@
+(venv) C:\Users\azzed\Documents\rag-system>python improve_rag.py
+C:\Users\azzed\Documents\rag-system\improve_rag.py:4: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import TextLoader
+
+Query : What is the secret password?
+
+First relevant chunk: Document 1: Company Security Protocols
+
+All employees must adhere to strict secu...
+
+Distance: 1.1042  |  Approx. similarity: 0.45
+Source: test_doc.txt
+
+Query : Does your manager have a car?
+
+First relevant chunk: Document 9: Credential Management System
+
+Our password management system require...
+
+Distance: 1.6940  |  Approx. similarity: 0.15
+Source: test_doc.txt
+
+Query : What is your favorite river?
+
+First relevant chunk: Document 12: Animation Production Pipeline
+
+Our production pipeline includes sto...
+
+Distance: 1.8778  |  Approx. similarity: 0.06
+Source: test_doc.txt
+
+
+Chunks before: 6
+Chunks added:  1
+Chunks after:  7
+
+
+Original store (1000 / 200): 7 chunks
+Small store (300 / 50):      32 chunks
+
+Question: What is the secret password?
+  1000 / 200: distance 1.104 | Document 1: Company Security Protocols
+
+All employees must adhere to strict security guidelines when...
+  300 / 50: distance 0.778 | All employees must adhere to strict security guidelines when accessing company systems. Authenticati...
+
+Question: What are the main topics covered?
+  1000 / 200: distance 1.521 | Document 6: Marketing Campaign Analysis
+
+Our recent marketing campaigns have shown strong engagement...
+  300 / 50: distance 1.509 | New employees receive comprehensive training on company policies and procedures. Building access car...
+
+Question: How many days a week can employees work remotely?
+  1000 / 200: distance 0.556 | Remote Work Policy
+Employees may work remotely for up to three days per week.
+Remote workers must co...
+  300 / 50: distance 0.556 | Remote Work Policy
+Employees may work remotely for up to three days per week.
+Remote workers must co...
+
+(venv) C:\Users\azzed\Documents\rag-system>

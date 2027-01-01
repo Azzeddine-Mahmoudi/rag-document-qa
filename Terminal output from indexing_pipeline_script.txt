@@ -1,0 +1,42 @@
+(venv) C:\Users\azzed\Documents\rag-system>python indexing_pipeline_script.py
+C:\Users\azzed\Documents\rag-system\indexing_pipeline_script.py:8: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import TextLoader, PyPDFLoader, UnstructuredMarkdownLoader
+
+[1/4] Loading Document: test_doc.txt
+ * Loaded  1 document(s)
+
+[2/4] Chunking documents
+Created 6 chunks
+Created 6 chunks
+
+[3/4] Initialising embedding model
+Embedding model ready
+
+[4/4] Creating vector store
+Vector store created with 6 chunks
+
+[Test] Testing similarity search
+ * Query : 'What is the secret password?'
+ * Found : 1 relevant chunks
+
+ Result 1:
+  Document 1: Company Security Protocols
+
+All employees must adhere to strict security guidelines when accessing company systems. Authentication credent...
+
+======================================================================
+* PIPELINE COMPLETE
+======================================================================
+
+* Vector store ready for queries!
+
+To query:
+
+Query: 'Tell me about the green character?'
+ * Found : 1 relevant chunks
+Top result:
+Document 1: Company Security Protocols
+
+All employees must adhere to strict security guidelines when accessing company systems. Authentication credent...
+
+(venv) C:\Users\azzed\Documents\rag-system>
